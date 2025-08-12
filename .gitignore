@@ -1,0 +1,238 @@
+# ===================================
+# Memosnap Project .gitignore
+# 前后端分离架构：Uni-app + Node.js/NestJS + PostgreSQL
+# ===================================
+
+# ===================================
+# 通用忽略规则
+# ===================================
+
+# 操作系统生成的文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# 编辑器和IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.cache
+
+# ===================================
+# Node.js 后端相关 (NestJS)
+# ===================================
+
+# 依赖目录
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# 运行时数据
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# 覆盖率目录
+lib-cov
+coverage/
+*.lcov
+.nyc_output
+
+# 构建输出
+dist/
+build/
+out/
+
+# TypeScript 编译输出
+*.tsbuildinfo
+
+# 环境变量文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# JWT 密钥等敏感配置
+config/secrets.json
+config/production.json
+config/local.json
+
+# ===================================
+# 前端 Uni-app 相关
+# ===================================
+
+# Uni-app 构建输出
+unpackage/
+dist/
+
+# 微信小程序相关
+project.config.json
+project.private.config.json
+sitemap.json
+
+# HBuilderX 相关
+.hbuilderx/
+
+# Vue.js 相关
+.nuxt
+.vuepress/dist
+
+# Webpack 相关
+.cache/
+
+# ===================================
+# 数据库相关 (PostgreSQL)
+# ===================================
+
+# 数据库备份文件
+*.sql
+*.dump
+*.backup
+
+# 数据库配置文件（包含敏感信息）
+database.json
+db-config.json
+
+# 数据库迁移临时文件
+migrations/*.js.map
+
+# ===================================
+# 开发工具相关
+# ===================================
+
+# ESLint 缓存
+.eslintcache
+
+# Prettier 缓存
+.prettiercache
+
+# TypeScript 缓存
+*.tsbuildinfo
+
+# Jest 测试缓存
+.jest/
+
+# ===================================
+# 部署和运维相关
+# ===================================
+
+# Docker 相关
+.dockerignore
+docker-compose.override.yml
+
+# PM2 相关
+ecosystem.config.js
+.pm2/
+
+# SSL 证书
+*.pem
+*.key
+*.crt
+*.csr
+
+# ===================================
+# 项目特定忽略
+# ===================================
+
+# 上传文件目录
+uploads/
+static/uploads/
+
+# 日志文件
+logs/
+*.log
+
+# 缓存目录
+.cache/
+tmp/
+
+# 测试覆盖率报告
+coverage/
+test-results/
+
+# API 文档生成
+docs/api/
+
+# 第三方库和工具
+vendor/
+tools/
+
+# ===================================
+# 移动端相关
+# ===================================
+
+# iOS 相关
+*.ipa
+*.dSYM.zip
+*.dSYM
+DerivedData/
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.moved-aside
+
+# Android 相关
+*.apk
+*.aab
+*.ap_
+*.dex
+bin/
+gen/
+out/
+.gradle/
+local.properties
+proguard/
+*.keystore
+
+# React Native 相关（如果后续扩展）
+metro.config.js
+
+# ===================================
+# 其他忽略规则
+# ===================================
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar
+
+# 备份文件
+*.bak
+*.backup
+*.old
+
+# 系统文件
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+deploy_versions/
+.rn_temp/
+.swc
